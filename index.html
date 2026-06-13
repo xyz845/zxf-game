@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>极客快跑</title>
+  <link rel="stylesheet" href="index.css">
+  <script defer src="index.js"></script>
+</head>
+<body>
+  <div class="page-shell">
+    <main class="game-shell" aria-label="极客快跑">
+      <div class="hud" aria-live="polite">
+        <div>
+          <strong>极客快跑</strong>
+          <span>长按跳更高，按↓蹲下躲雪碧</span>
+        </div>
+        <div class="scoreboard">
+          <span id="score">00000</span>
+          <span id="best">HI 00000</span>
+        </div>
+      </div>
+
+      <canvas id="game" width="960" height="360"></canvas>
+
+      <div id="overlay" class="overlay">
+        <h1>极客快跑</h1>
+        <p id="overlayText">空格 / ↑ 或跳跃按钮起跳，长按跳得更高；按 ↓ 或下蹲按钮躲过雪碧。</p>
+        <button id="startButton" type="button">开始</button>
+      </div>
+    </main>
+
+    <div class="mobile-controls" aria-label="移动端控制">
+      <button id="jumpButton" class="control-button jump-button" type="button">跳跃</button>
+      <button id="duckButton" class="control-button duck-button" type="button">下蹲</button>
+    </div>
+  </div>
+</body>
+</html>
